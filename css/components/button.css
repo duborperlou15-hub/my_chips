@@ -1,0 +1,13 @@
+.btn-blue {
+    background-color: #FF8C00; /* Un orange vif au lieu du bleu */
+    padding: 15px 20px;
+    border-radius: 50px; /* Plus arrondi pour un look moderne */
+    color: white;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    transition: background 0.3s ease;
+}
+
+.btn-blue:hover {
+    background-color: #E67E22;
+}
